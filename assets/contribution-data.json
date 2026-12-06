@@ -1,50 +1,8 @@
 {
   "username": "try-it-lakshya",
   "total": 78,
-  "generatedAt": "2026-12-05T11:18:18.040Z",
+  "generatedAt": "2026-12-06T11:06:50.069Z",
   "days": [
-    {
-      "date": "2025-11-30",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
-    {
-      "date": "2025-12-01",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
-    {
-      "date": "2025-12-02",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
-    {
-      "date": "2025-12-03",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
-    {
-      "date": "2025-12-04",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
-    {
-      "date": "2025-12-05",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
-    {
-      "date": "2025-12-06",
-      "contributions": 0,
-      "level": "NONE",
-      "repos": []
-    },
     {
       "date": "2025-12-07",
       "contributions": 0,
@@ -2418,6 +2376,12 @@
     },
     {
       "date": "2026-12-05",
+      "contributions": 0,
+      "level": "NONE",
+      "repos": []
+    },
+    {
+      "date": "2026-12-06",
       "contributions": 0,
       "level": "NONE",
       "repos": []
